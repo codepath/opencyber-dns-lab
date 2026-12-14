@@ -40,6 +40,10 @@ In the provided Docker container, you will find all the necessary tools and depe
 
 Part 3 also uses **[CyberChef](https://gchq.github.io/CyberChef/)** (in your browser) to decode the exfiltrated data.
 
+## Acknowledgments
+
+OpenCyber Labs were made possible with support from Okta For Good Fund, a fund of Tides Foundation.
+
 ## License
 
 The code in this repo (Dockerfile, Makefile, scripts, configuration) is licensed under the **Apache License 2.0**, see [LICENSE](./LICENSE). The lab instructions and other teaching material are licensed under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**, see [LICENSE-CONTENT](./LICENSE-CONTENT).
